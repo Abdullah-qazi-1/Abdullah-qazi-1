@@ -1,78 +1,35 @@
-<div align="center">
+![Abdullah • Data Science at Air University • Machine Learning and AI Agents](assets/banner.svg?v=3)
 
-<img src="assets/banner.svg?v=2" width="100%" alt="Abdullah - AI/ML Engineer" />
+**[Portfolio](https://abdullahqazi.is-a.dev/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/abdul1ahdatascientist/)** &nbsp; · &nbsp; **[Email](mailto:abdullahizaq321@gmail.com)** &nbsp; · &nbsp; **[All repositories](https://github.com/Abdullah-qazi-1?tab=repositories)**
 
-<br/>
+## About me
 
-<p>
-<a href="https://www.linkedin.com/in/abdullah1datascientist/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:abdullahizaq321@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Abdullah-qazi-1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+I'm Abdullah, a BS Data Science student at Air University in Islamabad. I build machine learning models and AI agents in Python. Two questions guide my work: how well does a model perform on new data, and when should an AI system ask a person to review its decisions?
 
-</div>
+My coursework covers **Applied Statistics, Machine Learning, Deep Learning, and Databases**. I study the theory behind neural networks and use TensorFlow for hands-on experiments. I work with MySQL for relational data.
 
-<br/>
+## Selected projects
 
-## About
+| Project | What I built |
+| --- | --- |
+| **[AgentCare](https://github.com/Abdullah-qazi-1/agentcare-ai-patient-coordination)** | A FastAPI and LangGraph application that routes patient administration requests, records decisions, and asks staff to approve selected actions. |
+| **[SmartReco](https://github.com/Abdullah-qazi-1/smartreco-behavioral-ai-agent)** | A course recommendation agent that uses learner activity to rank interests and checks whether retrieved courses match before recommending them. |
+| **[Freight Rate Prediction](https://github.com/Abdullah-qazi-1/spotter-freight-rate-ml)** | A CatBoost model for truckload pricing. Tuning reduced mean absolute error from **$143.18 to $133.09** on a holdout set of later shipments. |
+| **[Phishing Website Detection](https://github.com/Abdullah-qazi-1/End-to-End-Mloops-Project-)** | A training pipeline with automated hyperparameter tuning, MLflow experiment tracking, and a FastAPI prediction endpoint packaged with Docker. |
+| **[Pakistan Food Price Intelligence](https://github.com/Abdullah-qazi-1/pakistan-food-price-intelligence)** | A model that estimates prices for five food staples using economic and weather data. I removed features that leaked target information into training. |
+| **[Git Repository AI Assistant](https://github.com/Abdullah-qazi-1/git-repo-ai-assistant)** | A retrieval-augmented assistant that answers questions about a public GitHub repository using its own code and documentation. |
 
-- B.S. Data Science, Air University, Islamabad, Pakistan
-- Machine Learning Engineer focused on RAG pipelines, GenAI systems, and MLOps
-- Built 4+ end-to-end ML/GenAI systems, from data ingestion to cloud deployment
-- Models delivering 94%+ F1-score and 0.97 R² score on real-world data
-- Currently sharpening skills in LLM fine-tuning and production-grade AI systems
+## Tools I use
 
-<br/>
+| Area | Tools |
+| --- | --- |
+| Data analysis | Python, pandas, NumPy, Matplotlib, Seaborn, Plotly |
+| Machine learning | scikit-learn, CatBoost, XGBoost |
+| Deep learning | TensorFlow |
+| Databases | MySQL |
+| AI applications | LangGraph, LangChain, retrieval-augmented generation (RAG) |
+| APIs and delivery | FastAPI, Flask, Docker, MLflow, GitHub Actions |
 
-## Technical Stack
+## Get in touch
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,r,fastapi,flask,docker,aws,mysql,mongodb,github,git,linux,vscode&theme=dark" />
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-2E7D32?style=flat-square" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-<img src="https://img.shields.io/badge/FAISS%20%2F%20ChromaDB-4B8BBE?style=flat-square" />
-</div>
-
-<br/>
-
-## Featured Projects
-
-<img src="assets/projects.svg" width="100%" alt="Featured Projects" />
-
-<p align="center"><i>More projects: <a href="https://github.com/Abdullah-qazi-1?tab=repositories">github.com/Abdullah-qazi-1</a></i></p>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Abdullah-qazi-1&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0b0d16&title_color=00fff2&icon_color=b967ff" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah-qazi-1&theme=radical&hide_border=true&background=0b0d16&ring=00fff2&fire=ff2e88&currStreakLabel=00fff2" height="165" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-qazi-1&theme=react-dark&hide_border=true&bg_color=0b0d16&color=00fff2&line=b967ff&point=ff2e88&hide_title=false" width="100%" alt="Abdullah's contribution graph" />
-
-</div>
-
-<br/>
-
-## Contact
-
-<div align="center">
-
-abdullahizaq321@gmail.com &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/abdullah1datascientist/">LinkedIn</a> &nbsp;|&nbsp; Islamabad, Pakistan
-
-<img src="https://komarev.com/ghpvc/?username=Abdullah-qazi-1&style=flat-square&color=b967ff&label=PROFILE+VIEWS" />
-
-</div>
+I'm open to internships and collaborations in machine learning and AI engineering. [Email me](mailto:abdullahizaq321@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/abdul1ahdatascientist/).
